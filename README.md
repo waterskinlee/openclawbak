@@ -99,17 +99,6 @@ By default, output is written into the script directory:
 - Store archives in encrypted storage.
 - Never commit backup archives to Git.
 
-## Publish to GitHub (new users)
-
-```bash
-git init
-git add .
-git commit -m "feat: add interactive OpenClaw backup/restore toolkit"
-git branch -M main
-git remote add origin <YOUR_REPO_URL>
-git push -u origin main
-```
-
 ## License
 
 MIT (see `LICENSE`).
