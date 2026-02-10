@@ -1,0 +1,7 @@
+# Backup artifacts
+openclaw-backup-*.tar.gz
+openclaw-backup-*.tar.gz.sha256
+openclaw-backup-*.manifest.txt
+
+# Restore scratch dirs
+restore-*/
